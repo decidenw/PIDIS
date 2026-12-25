@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="diag1" name="Рекламное агентство">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="860" pageHeight="780" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="v27_title" value="Рекламное агентство" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=15;" vertex="1" parent="1"><mxGeometry x="200" y="30" width="460" height="30" as="geometry"/></mxCell>
+        <mxCell id="v27_a_guest" value="Гость" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1;fontSize=11;" vertex="1" parent="1"><mxGeometry x="60" y="90" width="30" height="60" as="geometry"/></mxCell>
+        <mxCell id="v27_a_client" value="Заказчик" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1;fontSize=11;" vertex="1" parent="1"><mxGeometry x="60" y="275" width="30" height="60" as="geometry"/></mxCell>
+        <mxCell id="v27_e_gen" value="" style="endArrow=block;endFill=0;endSize=10;html=1;rounded=0;strokeColor=#000000;" edge="1" parent="1" source="v27_a_client" target="v27_a_guest"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="v27_a_r1" value="Менеджер проектов" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1;fontSize=11;" vertex="1" parent="1"><mxGeometry x="750" y="115" width="30" height="60" as="geometry"/></mxCell>
+        <mxCell id="v27_a_r2" value="Дизайнер / Маркетолог" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1;fontSize=11;" vertex="1" parent="1"><mxGeometry x="750" y="305" width="30" height="60" as="geometry"/></mxCell>
+        <mxCell id="v27_uc_g1" value="Просмотреть
+портфолио и услуги" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" vertex="1" parent="1"><mxGeometry x="195" y="75" width="145" height="58" as="geometry"/></mxCell>
+        <mxCell id="v27_uc_g2" value="Авторизоваться в
+кабинете" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" vertex="1" parent="1"><mxGeometry x="195" y="150" width="145" height="58" as="geometry"/></mxCell>
+        <mxCell id="v27_uc_cmain" value="Заказать рекламную
+кампанию" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" vertex="1" parent="1"><mxGeometry x="195" y="275" width="150" height="60" as="geometry"/></mxCell>
+        <mxCell id="v27_uc_cinc" value="Заполнить бриф и
+оплатить" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" vertex="1" parent="1"><mxGeometry x="195" y="415" width="150" height="58" as="geometry"/></mxCell>
+        <mxCell id="v27_uc_cext" value="Заказать доп.
+аналитику" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" vertex="1" parent="1"><mxGeometry x="380" y="415" width="150" height="58" as="geometry"/></mxCell>
+        <mxCell id="v27_uc_c2" value="Просмотреть отчет
+по эффективности" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" vertex="1" parent="1"><mxGeometry x="375" y="230" width="145" height="58" as="geometry"/></mxCell>
+        <mxCell id="v27_uc_s1" value="Составить медиаплан
+и смету" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" vertex="1" parent="1"><mxGeometry x="540" y="90" width="150" height="58" as="geometry"/></mxCell>
+        <mxCell id="v27_uc_sshared" value="Согласовать макеты" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" vertex="1" parent="1"><mxGeometry x="540" y="185" width="150" height="58" as="geometry"/></mxCell>
+        <mxCell id="v27_uc_s2" value="Разработать креативы
+и запустить рекламу" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" vertex="1" parent="1"><mxGeometry x="540" y="310" width="150" height="58" as="geometry"/></mxCell>
+        <mxCell id="v27_lnk_0" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" edge="1" parent="1" source="v27_a_guest" target="v27_uc_g1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="v27_lnk_1" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" edge="1" parent="1" source="v27_a_guest" target="v27_uc_g2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="v27_lnk_2" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" edge="1" parent="1" source="v27_a_client" target="v27_uc_cmain"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="v27_lnk_3" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" edge="1" parent="1" source="v27_a_client" target="v27_uc_c2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="v27_lnk_4" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" edge="1" parent="1" source="v27_a_r1" target="v27_uc_s1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="v27_lnk_5" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" edge="1" parent="1" source="v27_a_r1" target="v27_uc_sshared"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="v27_lnk_6" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" edge="1" parent="1" source="v27_a_r2" target="v27_uc_s2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="v27_e_inc" value="&lt;&lt;include&gt;&gt;" style="endArrow=open;endSize=10;dashed=1;html=1;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;strokeColor=#000000;" edge="1" parent="1" source="v27_uc_cmain" target="v27_uc_cinc"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="v27_e_ext" value="&lt;&lt;extend&gt;&gt;" style="endArrow=open;endSize=10;dashed=1;html=1;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;strokeColor=#000000;" edge="1" parent="1" source="v27_uc_cext" target="v27_uc_cmain"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="v27_a0_box" value="Проведение рекламных
+кампаний" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=11;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;" vertex="1" parent="1"><mxGeometry x="310" y="575" width="220" height="105" as="geometry"/></mxCell>
+        <mxCell id="v27_a0_num" value="A0" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=bottom;fontStyle=1;fontSize=11;" vertex="1" parent="1"><mxGeometry x="498" y="658" width="28" height="20" as="geometry"/></mxCell>
+        <mxCell id="v27_in_0" value="Бриф заказчика" style="endArrow=classic;html=1;rounded=0;fontSize=10;verticalAlign=bottom;labelBackgroundColor=#ffffff;strokeColor=#000000;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="165" y="610" as="sourcePoint"/><mxPoint x="310" y="610" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="v27_in_1" value="Бюджет на рекламу" style="endArrow=classic;html=1;rounded=0;fontSize=10;verticalAlign=bottom;labelBackgroundColor=#ffffff;strokeColor=#000000;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="165" y="645" as="sourcePoint"/><mxPoint x="310" y="645" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="v27_out_0" value="Запущенная реклама" style="endArrow=classic;html=1;rounded=0;fontSize=10;verticalAlign=bottom;labelBackgroundColor=#ffffff;strokeColor=#000000;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="530" y="610" as="sourcePoint"/><mxPoint x="680" y="610" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="v27_out_1" value="Отчет и макеты" style="endArrow=classic;html=1;rounded=0;fontSize=10;verticalAlign=bottom;labelBackgroundColor=#ffffff;strokeColor=#000000;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="530" y="645" as="sourcePoint"/><mxPoint x="680" y="645" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="v27_ctrl_0" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="365" y="520" as="sourcePoint"/><mxPoint x="365" y="575" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="v27_ctrl_lbl_0" value="Закон о рекламе РФ" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=wrap;fontSize=10;" vertex="1" parent="1"><mxGeometry x="323" y="483" width="84" height="36" as="geometry"/></mxCell>
+        <mxCell id="v27_ctrl_1" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="420" y="520" as="sourcePoint"/><mxPoint x="420" y="575" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="v27_ctrl_lbl_1" value="ТЗ и бриф" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=wrap;fontSize=10;" vertex="1" parent="1"><mxGeometry x="378" y="483" width="84" height="36" as="geometry"/></mxCell>
+        <mxCell id="v27_ctrl_2" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="475" y="520" as="sourcePoint"/><mxPoint x="475" y="575" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="v27_ctrl_lbl_2" value="Прайс агентства" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=wrap;fontSize=10;" vertex="1" parent="1"><mxGeometry x="433" y="483" width="84" height="36" as="geometry"/></mxCell>
+        <mxCell id="v27_mech_0" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="383" y="735" as="sourcePoint"/><mxPoint x="383" y="680" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="v27_mech_lbl_0" value="Маркетологи и дизайн." style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;whiteSpace=wrap;fontSize=10;" vertex="1" parent="1"><mxGeometry x="333" y="736" width="100" height="30" as="geometry"/></mxCell>
+        <mxCell id="v27_mech_1" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="456" y="735" as="sourcePoint"/><mxPoint x="456" y="680" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="v27_mech_lbl_1" value="Рекламные площадки и ИС" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;whiteSpace=wrap;fontSize=10;" vertex="1" parent="1"><mxGeometry x="406" y="736" width="100" height="30" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
